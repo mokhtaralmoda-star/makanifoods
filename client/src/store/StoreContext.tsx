@@ -96,6 +96,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         const mapped = data.products.map((p: any) => ({
           ...p,
           image: p.image || (p.images && p.images[0]) || '',
+          vendor: p.vendor === 'Makani Foods' ? 'Qic' : p.vendor,
         }));
         setProducts(mapped);
         setCollectionProducts(data.collectionProducts);
@@ -137,7 +138,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       return;
     }
     setCart(prev => prev.map(item =>
-      item.product.id === productId && item.variant.id === variantId
+      item.product.id === product.id && item.variant.id === variant.id
         ? { ...item, quantity }
         : item
     ));
