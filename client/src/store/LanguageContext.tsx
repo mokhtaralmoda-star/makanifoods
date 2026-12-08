@@ -29,7 +29,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'header.noResults': { ar: 'لا توجد نتائج', en: 'No results' },
   'header.shopFrozen': { ar: 'تسوق الأطعمة المجمدة', en: 'Shop Frozen Foods' },
   'header.shopChilledDry': { ar: 'تسوق الأطعمة المبردة والجافة', en: 'Shop Chilled & Dry Foods' },
-  'header.logoName': { ar: 'Qic', en: 'Qic' },
+  'header.logoName': { ar: 'مكاني\nفودز', en: 'Makani\nFoods' },
   'header.logoTagline': { ar: 'مختصوا الأغذية المجمدة', en: 'Frozen Food Specialists' },
 
   // Product Card
@@ -115,7 +115,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'search.tryDifferent': { ar: 'حاول البحث بكلمات مختلفة', en: 'Try searching with different keywords' },
 
   // Footer
-  'footer.brandName': { ar: 'Qic', en: 'Qic' },
+  'footer.brandName': { ar: 'مكاني فودز', en: 'Makani Foods' },
   'footer.about': {
     ar: 'مختصوا الأغذية المجمدة في الكويت. نوفر لك أجود المنتجات المجمدة والمبردة بأسعار منافسة مع توصيل لباب بيتك.',
     en: 'Frozen food specialists in Kuwait. We provide you with the finest frozen and chilled products at competitive prices with delivery to your doorstep.',
@@ -132,7 +132,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'footer.termsConditions': { ar: 'الشروط والأحكام', en: 'Terms & Conditions' },
   'footer.contactTitle': { ar: 'تواصل معنا', en: 'Contact Us' },
   'footer.paymentMethods': { ar: 'طرق الدفع:', en: 'Payment Methods:' },
-  'footer.copyright': { ar: '© {year} Qic. جميع الحقوق محفوظة.', en: '© {year} Qic. All rights reserved.' },
+  'footer.copyright': { ar: '© {year} مكاني فودز. جميع الحقوق محفوظة.', en: '© {year} Makani Foods. All rights reserved.' },
 
   // Origins
   'origin.uae': { ar: 'الإمارات العربية المتحدة', en: 'United Arab Emirates' },
