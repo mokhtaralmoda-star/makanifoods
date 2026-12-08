@@ -96,7 +96,7 @@ export default function StoreHeader() {
       </div>
 
       {/* Main header - Red background */}
-      <div className="store-main-header" style={{ background: '#6568f4', padding: '12px 0' }}>
+      <div className="store-main-header" style={{ background: '#e4042c', padding: '12px 0' }}>
         <div className="store-main-header-inner" style={{ maxWidth: '1400px', margin: '0 auto', padding: '0 30px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           {/* Logo + tagline */}
           <a onClick={() => navigate('/store')} style={{ cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '12px', textDecoration: 'none', flexShrink: 0 }}>
@@ -162,7 +162,7 @@ export default function StoreHeader() {
             <a onClick={() => setCartDrawerOpen(true)} style={{ cursor: 'pointer', position: 'relative', padding: '4px' }}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
               {cartCount > 0 && (
-                <span style={{ position: 'absolute', top: '-6px', [isRTL ? 'right' : 'left']: '-6px', background: 'white', color: '#6568f4', borderRadius: '50%', width: '18px', height: '18px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '10px', fontWeight: 'bold' }}>
+                <span style={{ position: 'absolute', top: '-6px', [isRTL ? 'right' : 'left']: '-6px', background: 'white', color: '#e4042c', borderRadius: '50%', width: '18px', height: '18px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '10px', fontWeight: 'bold' }}>
                   {cartCount}
                 </span>
               )}
@@ -249,7 +249,7 @@ export default function StoreHeader() {
       )}
 
       {/* Mobile Categories Bar */}
-      <div className="store-mobile-categories" style={{ background: '#6568f4', padding: '0', display: 'none', overflowX: 'auto', overflowY: 'hidden' }}>
+      <div className="store-mobile-categories" style={{ background: '#e4042c', padding: '0', display: 'none', overflowX: 'auto', overflowY: 'hidden' }}>
         <div style={{ display: 'flex', gap: '0', padding: '0', whiteSpace: 'nowrap' }}>
           <a onClick={() => navigate('/store/collection/frozen')} style={{ flex: '0 0 auto', padding: '12px 16px', color: 'white', cursor: 'pointer', fontSize: '13px', fontWeight: 500, textDecoration: 'none', borderRight: '1px solid rgba(255,255,255,0.2)' }}>
             {t('header.frozenFoods')}
@@ -299,7 +299,7 @@ export default function StoreHeader() {
                 }}
                 autoFocus
               />
-              <button type="submit" style={{ background: '#6568f4', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '4px', cursor: 'pointer', fontWeight: 600, fontSize: '14px' }}>
+              <button type="submit" style={{ background: '#e4042c', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '4px', cursor: 'pointer', fontWeight: 600, fontSize: '14px' }}>
                 {t('header.search') || 'Search'}
               </button>
             </form>
@@ -338,7 +338,7 @@ export default function StoreHeader() {
         <>
           <div onClick={() => setMobileMenuOpen(false)} style={{ position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, background: 'rgba(0,0,0,0.5)', zIndex: 200 }} />
           <div style={{ position: 'fixed', top: 0, [isRTL ? 'right' : 'left']: 0, width: '280px', height: '100%', background: 'white', zIndex: 201, overflowY: 'auto', boxShadow: '2px 0 15px rgba(0,0,0,0.2)', direction: dir }}>
-            <div style={{ background: '#6568f4', padding: '20px 16px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+            <div style={{ background: '#e4042c', padding: '20px 16px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
               <span style={{ color: 'white', fontSize: '20px', fontWeight: 800 }}>{t('header.logoName')}</span>
               <button onClick={() => setMobileMenuOpen(false)} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '4px' }}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
@@ -363,7 +363,7 @@ export default function StoreHeader() {
               <a onClick={() => { navigate('/store/collection/new-arrivals'); setMobileMenuOpen(false); }} style={{ display: 'block', padding: '14px 20px', fontSize: '15px', fontWeight: 700, color: '#222', cursor: 'pointer', textDecoration: 'none', borderBottom: '1px solid #f0f0f0' }}>
                 {t('header.newArrivals')}
               </a>
-              <a onClick={() => { navigate('/store/collection/promotion'); setMobileMenuOpen(false); }} style={{ display: 'block', padding: '14px 20px', fontSize: '15px', fontWeight: 700, color: '#6568f4', cursor: 'pointer', textDecoration: 'none', borderBottom: '1px solid #f0f0f0' }}>
+              <a onClick={() => { navigate('/store/collection/promotion'); setMobileMenuOpen(false); }} style={{ display: 'block', padding: '14px 20px', fontSize: '15px', fontWeight: 700, color: '#e4042c', cursor: 'pointer', textDecoration: 'none', borderBottom: '1px solid #f0f0f0' }}>
                 {t('header.offers')}
               </a>
               <a onClick={() => { navigate('/store/collection/boxes'); setMobileMenuOpen(false); }} style={{ display: 'block', padding: '14px 20px', fontSize: '15px', fontWeight: 700, color: '#222', cursor: 'pointer', textDecoration: 'none', borderBottom: '1px solid #f0f0f0' }}>
