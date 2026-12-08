@@ -58,7 +58,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'cart.total': { ar: 'اجمالي', en: 'Total' },
   'cart.deliveryNote': { ar: 'رسوم التوصيل محسوبة على صفحة الشراء.', en: 'Delivery fees calculated at checkout.' },
   'cart.catchWeightNote': {
-    ar: 'سعر الحبة {price} د.ك. سيتم استرداد أي فرق نقدي لحسابك تلقائيًا بناءً على الوزن الصافي.',
+    ar: 'سعر الحبة {price} د.ك. سيتم استرداد أي فرق نقدي لحسابك تلقائيًا بناء على الوزن الصافي.',
     en: 'Price per piece {price} KD. Any difference will be automatically refunded based on net weight.',
   },
 

@@ -138,7 +138,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       return;
     }
     setCart(prev => prev.map(item =>
-      item.product.id === product.id && item.variant.id === variant.id
+      item.product.id === productId && item.variant.id === variantId
         ? { ...item, quantity }
         : item
     ));
