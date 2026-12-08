@@ -555,7 +555,7 @@ export default function KNETPayment() {
 
               <div style={fieldRow}>
                 <label style={fieldLabel}>Merchant:</label>
-                <span style={fieldValue}>Qic</span>
+                <span style={fieldValue}>Makani Foods</span>
               </div>
               <div style={fieldRow}>
                 <label style={fieldLabel}>Amount:</label>
@@ -697,7 +697,7 @@ export default function KNETPayment() {
                         <rect x="28" y="92" width="196" height="40" rx="5" fill="#e8ecf1" />
                         <rect x="240" y="92" width="52" height="40" rx="5" fill="#ffffff" />
                         <text x="266" y="118" fill="#111827" fontSize="17" fontWeight="bold" fontFamily="monospace" textAnchor="middle">123</text>
-                        <circle cx="266" cy="112" r="34" fill="none" stroke="#6568f4" strokeWidth="3.5" />
+                        <circle cx="266" cy="112" r="34" fill="none" stroke="#ef4444" strokeWidth="3.5" />
                       </svg>
 
                       <button
@@ -801,7 +801,7 @@ export default function KNETPayment() {
 
               <div style={fieldRow}>
                 <label style={fieldLabel}>Merchant:</label>
-                <span style={fieldValue}>Qic</span>
+                <span style={fieldValue}>Makani Foods</span>
               </div>
               <div style={fieldRow}>
                 <label style={fieldLabel}>Amount:</label>
