@@ -150,7 +150,7 @@ export default function QuickAddModal({ product, onClose }: QuickAddModalProps) 
           style={{
             width: '100%',
             padding: '14px 20px',
-            background: added ? '#333' : '#e4042c',
+            background: added ? '#333' : '#6568f4',
             color: 'white',
             border: 'none',
             borderRadius: '30px',
